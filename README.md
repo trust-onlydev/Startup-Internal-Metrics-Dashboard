@@ -2,6 +2,16 @@
 
 Internal dashboard for founders to track users, revenue, activity and API requests.
 
+### Live deployment
+
+- **URL**: https://startup-internal-metrics-dashboard.vercel.app/
+
+### Screenshots
+
+Dashboard (logged in view):
+
+![Startup Internal Metrics Dashboard](./public/dashboard-screenshot.png)
+
 ### Tech stack
 
 - **Frontend**: Next.js (App Router, TypeScript, Tailwind CSS)
